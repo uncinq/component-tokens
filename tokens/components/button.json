@@ -102,6 +102,10 @@
       "$value": "{spacing.xs}", 
       "$type": "dimension" 
     },
+    "letterSpacing": {
+      "$value": "{letterSpacing.none}",
+      "$type": "dimension"
+    },
     "lineHeight":     { 
       "$value": "{lineHeight.snug}", 
       "$type": "dimension" 
